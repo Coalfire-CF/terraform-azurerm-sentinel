@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.0.1](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/compare/v2.0.0...v2.0.1) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#166](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/issues/166)) ([41995fd](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/commit/41995fd935f59d6f3962cab4943a1b9c394999f5))
+* **deps:** bump the org-actions group with 7 updates ([#167](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/issues/167)) ([d19f89c](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/commit/d19f89c3cb685d324e14906e403f3e61023f1607))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/issues/375)) ([#162](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/issues/162)) ([40872d4](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/commit/40872d4ac7c8055c0dfc22a06990a96549980f9f))
+
 ## [2.0.0](https://github.com/Coalfire-CF/terraform-azurerm-sentinel/compare/v1.2.4...v2.0.0) (2026-10-21)
 
 
